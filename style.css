@@ -1,0 +1,82 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: hsl(0, 0%, 90%);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 400px;
+    background-color: hsl(0, 0%, 30%);
+    border: none;
+    border-radius: 30px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+#keys {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+    padding: 10px;
+}
+
+button {
+    margin: 1px;
+    border: none;
+    border-radius: 150px;
+    height: 80px;
+    cursor: pointer;
+    font-size: 2.5rem;
+}
+
+#input {
+    width: 90%;
+    padding: 30px;
+    text-align: right;
+    border: none;
+    background-color: hsl(0, 0%, 80%);
+    font-size: 2.5rem;
+    font-family: monospace;
+}
+
+.op {
+    background-color: hsl(39, 100%, 50%);
+}
+
+.op:hover {
+    background-color: hsl(39, 100%, 60%);
+}
+
+.op:active {
+    background-color: hsl(39, 100%, 50%);
+}
+
+button:hover {
+    background-color: hsl(0, 0%, 90%);
+}
+
+button:active {
+    background-color: hsl(0, 0%, 80%);
+
+}
+
+#eq {
+    grid-column: 1 / -1;
+    width: 100%;
+    border-radius: 100px;    
+    background-color: hsl(39, 100%, 50%);
+}
+
+#c {
+    background-color: hsl(0, 100%, 60%);
+}
+
+ #keys #c:active {
+    background-color: hsl(0, 100%, 70%);
+ }
