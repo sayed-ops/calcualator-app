@@ -11,7 +11,7 @@ body {
     display: flex;
     flex-direction: column;
     gap: 10px;
-    width: 400px;
+    width: 300px;
     background-color: hsl(0, 0%, 30%);
     border: none;
     border-radius: 30px;
@@ -29,10 +29,11 @@ body {
 button {
     margin: 1px;
     border: none;
-    border-radius: 150px;
-    height: 80px;
+    border-radius: 30px;
+    height: 60px;
     cursor: pointer;
     font-size: 2.5rem;
+    color: black;
 }
 
 #input {
